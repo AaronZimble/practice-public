@@ -1,2 +1,2 @@
 this is public repo
-correctt me
+corrected me
