@@ -1,3 +1,3 @@
-Today is Thursday 17th
+this is public repo
 corrected me
 <br> I am working on GitHub<br>
